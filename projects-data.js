@@ -20,6 +20,43 @@ const LOCAL_CATEGORIES = [
 
 const LOCAL_PROJECTS = [
   {
+    id: "gericadence-clinical-followup",
+    featured: true,
+    year: "2026",
+    badge: { ar: "فكرة محمية", fr: "Idée protégée", en: "Protected Idea" },
+    likes_count: 1420,
+    demo_url: "",
+    categories: ["mobile"],
+    technologies: ["Flutter", "Mobile App", "UI/UX", "Branding", "RTL", "Localization", "Data Viz", "Design System"],
+
+    title: {
+      ar: "GeriCadence — تصميم تطبيق متابعة سريرية ذكية",
+      fr: "GeriCadence — Design d'application de suivi clinique intelligent",
+      en: "GeriCadence — Smart Clinical Follow-up App Design",
+    },
+    short_description: {
+      ar: "تصميم واجهات وهوية بصرية لتطبيق جوال للمتابعة السريرية، بثلاث لغات ودعم كامل للكتابة من اليمين إلى اليسار.",
+      fr: "Design d'interface et identité visuelle d'une application mobile de suivi clinique, en trois langues avec prise en charge complète du RTL.",
+      en: "Interface and brand identity design for a mobile clinical follow-up app, in three languages with full RTL support.",
+    },
+    full_description: {
+      ar: "عرض بصري لتصميم GeriCadence: هوية بصرية وواجهات جوال هادئة وواضحة، من الترحيب وتسجيل الدخول إلى لوحة المتابعة والمؤشرات والمواعيد. الفكرة محمية، لذلك يقتصر العرض على الجانب التصميمي.",
+      fr: "Présentation visuelle du design de GeriCadence : identité de marque et interfaces mobiles claires et apaisées, de l'accueil à la connexion, jusqu'au tableau de suivi, aux indicateurs et aux rendez-vous. L'idée étant protégée, la présentation se limite au design.",
+      en: "A visual showcase of the GeriCadence design: brand identity and calm, clear mobile interfaces, from welcome and sign-in to the follow-up dashboard, indicators and appointments. The idea is protected, so this showcase covers the design side only.",
+    },
+
+    cover_image_url: "assets/projects/gericadence/cover.webp",
+    thumbnail_url:   "assets/projects/gericadence/cover.webp",
+    gallery: [
+      "assets/projects/gericadence/cover.webp",
+      "assets/projects/gericadence/first-impression.webp",
+      "assets/projects/gericadence/clarity.webp",
+      "assets/projects/gericadence/data.webp",
+      "assets/projects/gericadence/languages.webp",
+      "assets/projects/gericadence/details.webp",
+    ],
+  },
+  {
       "id": "languicare-speech-care",
       "featured": false,
       "year": "2026",
@@ -264,6 +301,7 @@ const LOCAL_PROJECTS = [
     badge: { ar: "منصة طبية", fr: "Plateforme médicale", en: "Medical Platform" },
     likes_count: 1480,                       // shown as 1.5K
     demo_url: "",                            // ← ضع رابط التجربة هنا إن وجد
+    play_store_url: "https://play.google.com/store/apps/details?id=com.acmm.app&pli=1",
     categories: ["mobile", "dashboard"],
     technologies: ["Flutter", "Dart", "Supabase", "PostgreSQL", "Web Dashboard", "QR Code"],
 
