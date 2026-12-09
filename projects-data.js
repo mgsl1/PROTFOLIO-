@@ -20,6 +20,94 @@ const LOCAL_CATEGORIES = [
 
 const LOCAL_PROJECTS = [
   {
+    id: "fiidy-auto-parts-app",
+    featured: true,
+    year: "2026",
+    badge: {"ar": "تطبيق جوال", "fr": "Application mobile", "en": "Mobile App"},
+    likes_count: 1510,
+    demo_url: "",
+    categories: ["mobile", "ecommerce"],
+    technologies: ["Flutter", "Dart", "Marketplace", "Order Tracking", "Wallet & Payments", "Google Sign-In", "Maps", "RTL / Arabic"],
+
+    title: {
+      "ar": "Fi iDy — سوق قطع غيار السيارات في تطبيق واحد",
+      "fr": "Fi iDy — La marketplace de pièces auto en une seule application",
+      "en": "Fi iDy — The Auto Parts Marketplace in One App"
+    },
+    short_description: {
+      "ar": "تطبيق جوال بواجهة عربية RTL يجمع الزبون والبائع وسائق التوصيل: تصفّح قطع الغيار حسب الأقسام، تتبّع الطلبات، لوحة تحكم للبائع، ومحفظة وأرباح للسائق مع خريطة توصيل.",
+      "fr": "Application mobile en arabe RTL réunissant client, vendeur et livreur : catalogue de pièces par catégories, suivi des commandes, tableau de bord vendeur, portefeuille et gains du livreur avec carte de livraison.",
+      "en": "A mobile app with an Arabic RTL interface that connects customers, sellers and delivery drivers: browse parts by category, track orders, a seller dashboard, and a driver wallet and earnings with a delivery map."
+    },
+    full_description: {
+      "ar": "«Fi iDy» تطبيق جوال يجمع في مكان واحد كل ما يحتاجه سوق قطع غيار السيارات. عند التسجيل يختار المستخدم دوره: زبون لشراء المنتجات، بائع لعرض منتجاته، أو سائق لخدمات التوصيل، مع إدخال الاسم ورقم الهاتف بمفتاح الجزائر (+213) وكلمة المرور والولاية، أو التسجيل عبر Google. يتصفّح الزبون الأقسام (المحرك، الفرامل، الفلاتر والزيوت، البطاريات، التعليق والتوجيه، الإطارات، نظام التبريد، المصابيح والإكسسوارات) مع عدد المنتجات في كل قسم، ويبحث بالاسم أو الماركة أو رقم القطعة، ويطلب قطعة غير متوفرة عبر «شراء حسب الطلبية»، ويتابع طلباته بمراحل واضحة: استلام الطلب، جاري التحضير، قيد الشحن، تم التسليم. يملك البائع لوحة تحكم بإحصاءات المبيعات خلال 7 أيام وحالة الطلبات وأكثر المنتجات مبيعاً، وإدارة المنتجات بالتفعيل والإيقاف والمخزون، وصفحة حساب المتجر بالتقييمات والعناوين وطرق الشحن. أما السائق فيرى حالة الاتصال، رصيد المحفظة وسحب الأرباح، الطلبات المنجزة والتقييم، وسجل المعاملات، ويستقبل طلبات التوصيل على الخريطة مع المسافة والمدة ليقبلها أو يتجاهلها.",
+      "fr": "« Fi iDy » est une application mobile qui réunit tout ce dont le marché des pièces automobiles a besoin. À l'inscription, l'utilisateur choisit son rôle : client pour acheter, vendeur pour présenter ses produits, ou livreur pour les services de livraison, en saisissant son nom, son numéro avec l'indicatif algérien (+213), son mot de passe et sa wilaya, ou en s'inscrivant via Google. Le client parcourt les catégories (moteur, freins, filtres et huiles, batteries, suspension et direction, pneus, refroidissement, phares et accessoires) avec le nombre de produits par catégorie, recherche par nom, marque ou référence, commande une pièce introuvable via « Achat sur commande » et suit ses commandes étape par étape : réception, préparation, expédition, livraison. Le vendeur dispose d'un tableau de bord avec les ventes des 7 derniers jours, l'état des commandes et les produits les plus vendus, d'une gestion des produits (activation, stock) et d'une page boutique avec avis, adresses et modes d'expédition. Le livreur voit son statut de connexion, le solde de son portefeuille et le retrait de ses gains, ses livraisons et sa note, l'historique des transactions, et reçoit les demandes sur la carte avec distance et durée pour les accepter ou les ignorer.",
+      "en": "“Fi iDy” is a mobile app that brings everything the auto-parts market needs into one place. At sign-up the user picks a role: customer to buy products, seller to list products, or driver for delivery services, entering name, phone with the Algerian dial code (+213), password and wilaya, or signing up with Google. Customers browse categories (engine, brakes, filters and oils, batteries, suspension and steering, tires, cooling system, lights and accessories) with product counts, search by name, brand or part number, request an unavailable part through “Order on demand”, and follow orders through clear stages: order received, preparing, shipping, delivered. Sellers get a dashboard with 7-day sales, order status and best-selling products, product management with on/off toggles and stock, and a store account page with ratings, addresses and shipping methods. Drivers see their online status, wallet balance and earnings withdrawal, completed orders and rating, a transactions history, and receive delivery requests on a map with distance and duration to accept or ignore."
+    },
+    problem: {
+      "ar": "شراء قطع غيار السيارات مشتّت بين محلات وصفحات ومحادثات، دون كتالوج واضح أو تتبّع للطلب أو توصيل موثوق، ويصعب على البائع إدارة منتجاته وطلباته في مكان واحد.",
+      "fr": "L'achat de pièces auto est dispersé entre boutiques, pages et conversations, sans catalogue clair, suivi de commande ni livraison fiable, et le vendeur peine à gérer produits et commandes au même endroit.",
+      "en": "Buying car parts is scattered across shops, pages and chats, with no clear catalog, order tracking or reliable delivery, and sellers struggle to manage products and orders in one place."
+    },
+    solution: {
+      "ar": "منصّة واحدة بثلاثة أدوار (زبون، بائع، سائق) بتصميم بنفسجي برتقالي عصري، تجمع الكتالوج والبحث وتتبّع الطلب ولوحة البائع والمحفظة والتوصيل بالخريطة بواجهة عربية سهلة.",
+      "fr": "Une seule plateforme à trois rôles (client, vendeur, livreur) au design violet et orange moderne, qui réunit catalogue, recherche, suivi de commande, tableau de bord vendeur, portefeuille et livraison sur carte, dans une interface arabe simple.",
+      "en": "One platform with three roles (customer, seller, driver) in a modern purple-and-orange design, combining catalog, search, order tracking, seller dashboard, wallet and map-based delivery in a simple Arabic interface."
+    },
+    features: {
+      "ar": [
+        "تسجيل الدخول وإنشاء حساب بثلاثة أدوار: زبون، بائع، سائق",
+        "التسجيل برقم الهاتف (+213) أو عبر Google مع اختيار الولاية",
+        "أقسام قطع الغيار مع عدد المنتجات والبحث بالاسم أو الماركة أو الرقم",
+        "«شراء حسب الطلبية» للقطع غير المتوفرة",
+        "سلة الشراء وتتبّع الطلب بمراحل: استلام، تحضير، شحن، تسليم",
+        "لوحة البائع: مبيعات 7 أيام، حالة الطلبات، الأكثر مبيعاً",
+        "إدارة المنتجات بالتفعيل والإيقاف والمخزون وإضافة منتج جديد",
+        "حساب المتجر: التقييمات، العناوين ومناطق التوصيل، طرق الشحن",
+        "محفظة السائق وسحب الأرباح وسجل المعاملات",
+        "استقبال طلبات التوصيل على الخريطة بالمسافة والمدة (قبول/تجاهل)",
+        "إشعارات فورية وواجهة عربية RTL"
+      ],
+      "fr": [
+        "Connexion et inscription avec trois rôles : client, vendeur, livreur",
+        "Inscription par téléphone (+213) ou Google avec choix de la wilaya",
+        "Catégories de pièces avec nombre de produits et recherche par nom, marque ou référence",
+        "« Achat sur commande » pour les pièces indisponibles",
+        "Panier et suivi de commande : réception, préparation, expédition, livraison",
+        "Tableau de bord vendeur : ventes sur 7 jours, état des commandes, meilleures ventes",
+        "Gestion des produits : activation, stock et ajout d'un nouveau produit",
+        "Compte boutique : avis, adresses et zones de livraison, modes d'expédition",
+        "Portefeuille livreur, retrait des gains et historique des transactions",
+        "Demandes de livraison sur carte avec distance et durée (accepter/ignorer)",
+        "Notifications instantanées et interface arabe RTL"
+      ],
+      "en": [
+        "Sign-in and sign-up with three roles: customer, seller, driver",
+        "Sign-up by phone (+213) or Google, with wilaya selection",
+        "Part categories with product counts and search by name, brand or part number",
+        "“Order on demand” for unavailable parts",
+        "Cart and order tracking: received, preparing, shipping, delivered",
+        "Seller dashboard: 7-day sales, order status, best sellers",
+        "Product management with on/off toggles, stock and add-new-product",
+        "Store account: ratings, addresses and delivery zones, shipping methods",
+        "Driver wallet, earnings withdrawal and transactions history",
+        "Delivery requests on a map with distance and duration (accept/ignore)",
+        "Instant notifications and an Arabic RTL interface"
+      ]
+    },
+    cover_image_url: "assets/projects/fiidy/cover.webp",
+    thumbnail_url: "assets/projects/fiidy/cover.webp",
+    gallery: [
+      "assets/projects/fiidy/cover.webp",
+      "assets/projects/fiidy/overview.webp",
+      "assets/projects/fiidy/login.webp",
+      "assets/projects/fiidy/signup.webp",
+      "assets/projects/fiidy/customer.webp",
+      "assets/projects/fiidy/seller.webp",
+      "assets/projects/fiidy/driver.webp"
+    ]
+  },
+  {
     id: "gericadence-clinical-followup",
     featured: true,
     year: "2026",

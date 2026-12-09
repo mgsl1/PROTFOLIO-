@@ -1176,6 +1176,7 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
       'mawsoul-delivery': ['mawsoul', 'mawsool', 'mawsol', 'موصول'],
       'pixstube': ['pixstube', 'pixtube', 'pix tube', 'بيكستيوب', 'بكستيوب'],
       'domino-game': ['domino', 'dominos', 'دومينو'],
+      'fiidy-auto-parts-app': ['fiidy', 'fi idy', 'fi-idy', 'في ايدي', 'في إيدي', 'فيدي', 'auto parts', 'قطع غيار', 'قطع الغيار', 'pièces auto', 'pieces auto', 'spare parts'],
       'mawadda-app': ['mawadda', 'mawada', 'mawaddah', 'مودة', 'مودّة', 'marriage', 'زواج', 'mariage'],
       'lygend-gym': ['lygend', 'legend gym', 'ليجند', 'gym', 'نادي رياضي', 'salle de sport'],
       'nova-pet': ['nova pet', 'novapet', 'نوفا بت', 'pet shop', 'pet store', 'حيوانات اليفة', 'animaux'],
