@@ -20,6 +20,90 @@ const LOCAL_CATEGORIES = [
 
 const LOCAL_PROJECTS = [
   {
+    id: "deliv-delivery-app",
+    featured: true,
+    year: "2026",
+    badge: { ar: "تطبيق جوال", fr: "Application mobile", en: "Mobile App" },
+    likes_count: 1560,
+    demo_url: "",
+    play_store_url: "https://play.google.com/store/apps/details?id=com.deliv.customer",
+    app_store_url: "https://apps.apple.com/app/deliv/id6844120770",
+    categories: ["mobile", "ecommerce"],
+    technologies: ["Mobile App", "Delivery", "Live Tracking", "Maps", "Marketplace", "RTL / Arabic"],
+
+    title: {
+      "ar": "Deliv — تطبيق التوصيل وكل الخدمات بين يديك",
+      "fr": "Deliv — L'application de livraison et de services tout-en-un",
+      "en": "Deliv — The All-in-One Delivery & Services App"
+    },
+    short_description: {
+      "ar": "تطبيق جوال بواجهة عربية يجمع المطاعم والسوبرماركت والمحلات وخدمات التوصيل والنقل في مكان واحد، مع طلب سريع وتتبّع لحظي للسائق على الخريطة.",
+      "fr": "Application mobile en arabe qui réunit restaurants, supermarchés, boutiques, livraison et transport au même endroit, avec commande rapide et suivi du livreur en temps réel sur la carte.",
+      "en": "A mobile app with an Arabic interface that brings restaurants, supermarkets, shops, delivery and transport services together in one place, with quick ordering and live driver tracking on a map."
+    },
+    full_description: {
+      "ar": "«Deliv» تطبيق توصيل جزائري يضع كل أنواع الخدمات بين يدي المستخدم. من الصفحة الرئيسية يحدّد الزبون موقعه ويبحث عن منتج معيّن ويتصفّح الأقسام: مطاعم، محلات وسوبرماركت، مع بانر للخدمات المتنوعة وخيار «جسب الطلب» لطلب ما يريده مباشرة. صفحة المتجر تعرض قائمة المنتجات بالأسعار (مثل الأكلات التقليدية والبيتزا) مع أحجام وسلة شراء ومجموع الطلب. وتضم قائمة الخدمات توصيل وإرسال الطلبيات، إحضار طلبية من أي مكان، وخدمات التنقل مثل طلب تاكسي أو مارين. وبعد تأكيد الطلب يتابع الزبون سائقه على الخريطة لحظة بلحظة، مع مراحل الطلب (تم الطلب، جاري التجهيز، في الطريق، التوصيل) والمسافة والوقت المقدّر للوصول.",
+      "fr": "« Deliv » est une application de livraison algérienne qui met tous les services à portée de main. Depuis l'accueil, le client définit sa position, recherche un produit précis et parcourt les rubriques : restaurants, boutiques et supermarchés, avec une bannière de services variés et l'option « commande sur mesure ». La page boutique affiche les produits avec leurs prix (plats traditionnels, pizzas…), les tailles, le panier et le total. Le menu Services propose la livraison et l'envoi de colis, la récupération d'une commande n'importe où, ainsi que des services de transport comme le taxi ou la navette maritime. Après validation, le client suit son livreur sur la carte en direct, avec les étapes de la commande (commandée, en préparation, en route, livrée), la distance et l'heure d'arrivée estimée.",
+      "en": "“Deliv” is an Algerian delivery app that puts every kind of service in the user's hands. From the home screen the customer sets their location, searches for a specific product and browses categories: restaurants, shops and supermarkets, with a banner for the various services and a “custom order” option to request anything directly. The store page lists products with prices (traditional dishes, pizzas and more), sizes, a cart and the order total. The Services menu covers delivering and sending orders, picking up an order from anywhere, and transport services such as taxi and marine requests. After confirming, the customer follows the driver live on the map, with order stages (ordered, preparing, on the way, delivered), distance and estimated arrival time."
+    },
+    problem: {
+      "ar": "الطلب من المطاعم والمحلات وخدمات التوصيل والنقل موزّع بين تطبيقات ومكالمات ومحادثات، دون تتبّع واضح للطلب ولا وقت وصول مقدّر، مما يسبب الانتظار والارتباك.",
+      "fr": "Commander auprès de restaurants et de commerces, ou demander livraison et transport, se fait via plusieurs applications, appels et conversations, sans suivi clair ni heure d'arrivée estimée, ce qui crée attente et confusion.",
+      "en": "Ordering from restaurants and shops, or requesting delivery and transport, is spread across several apps, calls and chats, with no clear tracking or estimated arrival time, which causes waiting and confusion."
+    },
+    solution: {
+      "ar": "تطبيق واحد بتصميم بنفسجي عصري يجمع المتاجر والخدمات وسلة الشراء والتتبّع المباشر على الخريطة، بواجهة عربية بسيطة وسريعة تجعل الطلب أسهل وأسرع.",
+      "fr": "Une seule application au design violet moderne qui réunit boutiques, services, panier et suivi en direct sur carte, dans une interface arabe simple et rapide pour commander plus facilement.",
+      "en": "One app with a modern purple design that combines stores, services, cart and live map tracking in a simple, fast Arabic interface that makes ordering easier and quicker."
+    },
+    features: {
+      "ar": [
+        "تحديد الموقع والبحث عن منتج معيّن من الصفحة الرئيسية",
+        "أقسام: مطاعم، محلات، سوبرماركت مع بانر للخدمات المتنوعة",
+        "«جسب الطلب»: اطلب ما تريده مباشرة",
+        "صفحة المتجر: المنتجات بالأسعار والأحجام وسلة الشراء مع مجموع الطلب",
+        "قائمة خدمات: توصيل وإرسال الطلبيات وإحضار طلبية",
+        "خدمات التنقل: طلب تاكسي وطلب مارين",
+        "تتبّع السائق لحظة بلحظة على الخريطة مع تحديث مباشر",
+        "مراحل الطلب: تم الطلب، جاري التجهيز، في الطريق، التوصيل",
+        "المسافة والوقت المقدّر وساعة الوصول",
+        "واجهة عربية RTL وتصميم بنفسجي موحّد"
+      ],
+      "fr": [
+        "Définition de la position et recherche de produit depuis l'accueil",
+        "Rubriques : restaurants, boutiques, supermarchés et bannière de services",
+        "« Commande sur mesure » : demandez ce que vous voulez directement",
+        "Page boutique : produits avec prix, tailles et panier avec total",
+        "Menu services : livraison, envoi et récupération de commandes",
+        "Services de transport : taxi et navette maritime",
+        "Suivi du livreur en direct sur la carte avec mise à jour instantanée",
+        "Étapes : commandée, en préparation, en route, livrée",
+        "Distance, durée estimée et heure d'arrivée",
+        "Interface arabe RTL et design violet cohérent"
+      ],
+      "en": [
+        "Location setting and product search from the home screen",
+        "Categories: restaurants, shops, supermarkets, with a services banner",
+        "“Custom order”: request exactly what you want",
+        "Store page: products with prices, sizes and a cart with order total",
+        "Services menu: deliver, send and pick up orders",
+        "Transport services: taxi and marine requests",
+        "Live driver tracking on the map with instant updates",
+        "Order stages: ordered, preparing, on the way, delivered",
+        "Distance, estimated time and arrival clock",
+        "Arabic RTL interface with a consistent purple design"
+      ]
+    },
+    cover_image_url: "assets/projects/deliv/cover.webp",
+    thumbnail_url: "assets/projects/deliv/cover.webp",
+    gallery: [
+      "assets/projects/deliv/cover.webp",
+      "assets/projects/deliv/services.webp",
+      "assets/projects/deliv/tracking.webp",
+      "assets/projects/deliv/fast.webp"
+    ]
+  },
+  {
     id: "fiidy-auto-parts-app",
     featured: true,
     year: "2026",

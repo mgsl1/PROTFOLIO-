@@ -84,6 +84,7 @@
       if (e.target.closest('[data-allp-close]')) { close(); return; }
       var f = e.target.closest('.allp-filter');
       if (f) { state.filter = f.dataset.filter; paintFilters(); paintGrid(); return; }
+      if (e.target.closest('.ql')) return;
       var card = e.target.closest('.allp-card');
       if (card) openProject(card.dataset.id);
     });
@@ -134,7 +135,7 @@
         '<div class="allp-thumb"' + (img ? ' style="background-image:url(\'' + esc(img) + '\')"' : '') + '>' +
           (p.badge ? '<span class="project-badge">' + esc(pick(p.badge)) + '</span>' : '') +
         '</div>' +
-        '<div class="allp-info"><h3>' + esc(pick(p.title)) + '</h3><p>' + esc(pick(p.short_description)) + '</p>' +
+        '<div class="allp-info"><div class="pc-title-row"><h3>' + esc(pick(p.title)) + '</h3>' + (typeof projectQuickLinksHtml === 'function' ? projectQuickLinksHtml(p) : '') + '</div><p>' + esc(pick(p.short_description)) + '</p>' +
         '<div class="tag-row">' + tags + '</div></div></article>';
     }).join('');
   }

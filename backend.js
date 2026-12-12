@@ -514,6 +514,51 @@ function shareCopiedLabel() {
   return { en: "Link copied!", fr: "Lien copié !", ar: "تم نسخ الرابط!" }[currentLang()] || "Link copied!";
 }
 
+
+/* ============================================================
+   QUICK LINKS — small icons always shown at the TOP of a project
+   (card + modal) so visitors can open the live site / store pages
+   without opening the project first.
+============================================================ */
+const QL_ICONS = {
+  play: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="#00A0FF" d="M3.6 2.2 13.4 12 3.6 21.8c-.3-.2-.5-.6-.5-1.1V3.3c0-.5.2-.9.5-1.1z"/><path fill="#00E176" d="M3.6 2.2c.3-.2.8-.2 1.3.1l11.4 6.8-2.9 2.9z"/><path fill="#FF3A44" d="m3.6 21.8 9.8-9.8 2.9 2.9-11.4 6.8c-.5.3-1 .3-1.3.1z"/><path fill="#FFC900" d="m16.3 9.1 3.9 2.2c.7.4.7 1 0 1.4l-3.9 2.2-2.9-2.9z"/></svg>',
+  apple: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.21 3.09 3.79 3.04 1.52-.07 2.09-.99 3.94-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.61 1.09zM15.53 3.83c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.8-3.53 1.82-.78.9-1.45 2.34-1.27 3.71 1.34.1 2.72-.69 3.56-1.7z"/></svg>',
+  web: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5S9.4 5.2 12 2.5z"/></svg>',
+  github: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>',
+  video: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+};
+
+function projectQuickLinkList(p) {
+  const L = (en, fr, ar) => ({ en, fr, ar }[currentLang()] || en);
+  return [
+    { key: "play_store_url", cls: "ql-play", icon: QL_ICONS.play, label: "Google Play", badge: "assets/badges/google-play.png" },
+    { key: "app_store_url", cls: "ql-apple", icon: QL_ICONS.apple, label: "App Store", badge: "assets/badges/app-store.png" },
+    { key: "demo_url", cls: "ql-web", icon: QL_ICONS.web, label: L("Live demo", "Démo", "تجربة حية") },
+    { key: "website_url", cls: "ql-web", icon: QL_ICONS.web, label: L("Website", "Site web", "الموقع") },
+    { key: "github_url", cls: "ql-git", icon: QL_ICONS.github, label: "GitHub" },
+    { key: "video_url", cls: "ql-video", icon: QL_ICONS.video, label: L("Video", "Vidéo", "فيديو") },
+  ].filter((l) => p && p[l.key]).map((l) => ({ ...l, url: p[l.key] }));
+}
+
+/* small round icons (project cards) */
+function projectQuickLinksHtml(p) {
+  const list = projectQuickLinkList(p);
+  if (!list.length) return "";
+  return `<div class="ql-wrap">${list.map((l) =>
+    `<a class="ql ${l.cls}" href="${escHtml(l.url)}" target="_blank" rel="noopener noreferrer" title="${escHtml(l.label)}" aria-label="${escHtml(l.label)}">${l.icon}</a>`
+  ).join("")}</div>`;
+}
+
+/* top bar inside the project modal: store badges + small pills */
+function projectTopbarHtml(p) {
+  const list = projectQuickLinkList(p);
+  if (!list.length) return "";
+  return `<div class="pm-topbar">${list.map((l) => l.badge
+    ? `<a class="pm-badge-link" href="${escHtml(l.url)}" target="_blank" rel="noopener noreferrer" title="${escHtml(l.label)}" aria-label="${escHtml(l.label)}"><img src="${l.badge}" alt="${escHtml(l.label)}" height="40" loading="lazy" decoding="async"></a>`
+    : `<a class="pm-quick" href="${escHtml(l.url)}" target="_blank" rel="noopener noreferrer" title="${escHtml(l.label)}">${l.icon}<span>${escHtml(l.label)}</span></a>`
+  ).join("")}</div>`;
+}
+
 function shareButtonHtml(projectId, sizeClass = "") {
   const label = shareLabel();
   return `
@@ -944,7 +989,10 @@ function paintProjects() {
           </div>
         </div>
         <div class="project-body">
-          <h3>${escHtml(pickI18n(p.title))}</h3>
+          <div class="pc-title-row">
+            <h3>${escHtml(pickI18n(p.title))}</h3>
+            ${projectQuickLinksHtml(p)}
+          </div>
           <p>${escHtml(pickI18n(p.short_description))}</p>
           <div class="tag-row">${techTags}</div>
         </div>
@@ -960,7 +1008,7 @@ function paintProjects() {
   // Click / keyboard → open project detail modal (ignore clicks on like/share buttons)
   gridWrap.querySelectorAll(".project-card").forEach((card) => {
     const open = (e) => {
-      if (e.target.closest(".like-btn, .share-btn")) return;
+      if (e.target.closest(".like-btn, .share-btn, .ql")) return;
       const idx = Number(card.dataset.projectIdx);
       const project = projects[idx];
       if (project) openProjectModal(project);
@@ -968,7 +1016,7 @@ function paintProjects() {
     card.addEventListener("click", open);
     card.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
-        if (e.target.closest(".like-btn, .share-btn")) return;
+        if (e.target.closest(".like-btn, .share-btn, .ql")) return;
         e.preventDefault();
         open(e);
       }
@@ -1110,6 +1158,7 @@ function openProjectModal(p) {
   overlay.innerHTML = `
     <div class="pm-dialog" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
       <button type="button" class="pm-close" aria-label="${escHtml(L("close"))}">×</button>
+      ${projectTopbarHtml(p)}
       <div class="pm-layout">
         ${galleryHtml}
         <div class="pm-content">
@@ -1126,15 +1175,6 @@ function openProjectModal(p) {
           ${pickI18n(p.short_description) ? `<p class="pm-lead">${escHtml(pickI18n(p.short_description))}</p>` : ""}
           ${metaBits.length ? `<div class="pm-meta">${metaBits.join("")}</div>` : ""}
           ${techTags ? `<div class="tag-row pm-tags">${techTags}</div>` : ""}
-          ${links.length ? `
-            <div class="pm-links">
-              ${links.map((l) => `
-                <a class="pm-link" href="${escHtml(p[l.key])}" target="_blank" rel="noopener noreferrer">
-                  <span>${l.icon}</span> ${escHtml(l.label[currentLang()] || l.label.en)}
-                </a>
-              `).join("")}
-            </div>
-          ` : ""}
           ${pickI18n(p.full_description) ? `
             <div class="pm-section">
               <h3>${escHtml(L("about"))}</h3>
