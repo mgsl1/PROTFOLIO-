@@ -20,87 +20,79 @@ const LOCAL_CATEGORIES = [
 
 const LOCAL_PROJECTS = [
   {
-    id: "marhal-moving-app",
-    featured: true,
-    year: "2026",
-    badge: { ar: "تطبيق جوال", fr: "Application mobile", en: "Mobile App" },
-    likes_count: 1580,
-    demo_url: "",
-    categories: ["mobile"],
-    technologies: ["Mobile App", "AI Measurement", "Logistics", "Live Tracking", "Maps", "RTL / Arabic"],
-
-    title: {
-      "ar": "مرحّل — تطبيق نقل الأثاث والبضائع داخل الجزائر",
-      "fr": "Marhal — Application de transport de meubles et de marchandises en Algérie",
-      "en": "Marhal — Furniture & Goods Moving App for Algeria"
+    "id": "marhal-platform",
+    "featured": true,
+    "year": "2026",
+    "badge": {
+      "ar": "تطبيق ومنصة",
+      "fr": "Application et plateforme",
+      "en": "App & Platform"
     },
-    short_description: {
-      "ar": "تطبيق جوال يربط الزبائن بناقلي الأثاث والبضائع، مع قياس ذكي بالذكاء الاصطناعي من صورة واحدة، ومقارنة عروض الناقلين، وتتبّع الشحنة على الخريطة.",
-      "fr": "Application mobile qui met en relation clients et transporteurs de meubles et de marchandises, avec mesure intelligente par IA à partir d'une seule photo, comparaison des offres et suivi du colis sur la carte.",
-      "en": "A mobile app that connects customers with furniture and goods movers, featuring AI smart measurement from a single photo, mover offer comparison and live shipment tracking on a map."
+    "likes_count": 1250,
+    "demo_url": "",
+    "website_url": "https://marhal-dz.com/",
+    "stores_soon": true,
+    "categories": [
+      "mobile",
+      "dashboard",
+      "website"
+    ],
+    "technologies": [
+      "Mobile App",
+      "Dashboard",
+      "Website",
+      "AI Measurement",
+      "Live Tracking",
+      "RTL / Arabic"
+    ],
+    "title": {
+      "ar": "مرحال — تطبيق ولوحة تحكم وموقع لنقل الأثاث",
+      "fr": "Marhal — Application, tableau de bord et site de transport de meubles",
+      "en": "Marhal — Furniture Moving App, Dashboard & Website"
     },
-    full_description: {
-      "ar": "«مرحّل» منصة جزائرية تربط الزبائن بناقلي الأثاث والبضائع، من إرسال الطلب حتى التسليم. يبدأ الزبون طلب النقل بتحديد مدينتي الانطلاق والوصول ونوع الأثاث والمعلومات الإضافية. وبميزة «القياس الذكي» يصوّر أثاثه فيقدّر الذكاء الاصطناعي أبعاده وحجمه بالمتر المكعب ووزنه تلقائياً. بعد إرسال الطلب تصله عروض عدة ناقلين بسعر ووقت وصول متوقع ومواصفات كل ناقل، فيقارن ويختار الأنسب. ثم يتتبّع الشاحنة على الخريطة ويتواصل مع السائق بالمكالمة أو الدردشة، ويقيّمه بعد التسليم. وتجمع صفحة «طلباتي» كل الطلبات بحالاتها وتفاصيلها والفواتير، وتضم صفحة الرسائل محادثات الناقلين ودعم الفريق، مع تسجيل دخول بحساب زبون أو ناقل أو عبر Google وApple.",
-      "fr": "« Marhal » est une plateforme algérienne qui relie les clients aux transporteurs de meubles et de marchandises, de la demande jusqu'à la livraison. Le client démarre sa demande en choisissant les villes de départ et d'arrivée, le type de meubles et des informations complémentaires. Grâce à la « Mesure intelligente », il photographie son mobilier et l'IA estime automatiquement ses dimensions, son volume en mètres cubes et son poids. Après l'envoi, il reçoit les offres de plusieurs transporteurs avec prix, heure d'arrivée estimée et détails de chacun, puis compare et choisit. Il suit ensuite le camion sur la carte, contacte le chauffeur par appel ou chat et le note après la livraison. La page « Mes commandes » regroupe toutes les demandes avec leur statut, leurs détails et leurs factures, et la messagerie réunit les échanges avec les transporteurs et le support. L'inscription se fait en tant que client ou transporteur, ou via Google et Apple.",
-      "en": "“Marhal” is an Algerian platform that connects customers with furniture and goods movers, from sending the request to delivery. The customer starts a moving request by choosing the pickup and drop-off cities, the type of furniture and extra details. With the “Smart Measurement” feature they photograph their furniture and AI estimates its dimensions, volume in cubic meters and weight automatically. After sending the request, offers arrive from several movers with price, estimated arrival time and each mover's details, so the customer can compare and choose. They then track the truck on the map, contact the driver by call or chat, and rate them after delivery. The “My Orders” page gathers every request with its status, details and invoices, and the messages page holds conversations with movers and the support team. Sign-up is available as a customer or a mover, or through Google and Apple."
+    "short_description": {
+      "ar": "نقل أسهل، أينما كنت: تطبيق للزبائن، ولوحة تحكم للإدارة، وموقع ويب لمنصة مرحال.",
+      "fr": "Une application client, un tableau de bord d'administration et un site web pour la plateforme Marhal.",
+      "en": "A customer app, an admin dashboard and a website for the Marhal platform."
     },
-    problem: {
-      "ar": "تقدير حجم الأثاث وسعر النقل صعب، والتواصل مع الناقلين مشتّت بين مكالمات ورسائل، دون مقارنة واضحة للأسعار ولا تتبّع للشحنة أثناء الطريق.",
-      "fr": "Estimer le volume des meubles et le prix du transport est difficile, et les échanges avec les transporteurs sont dispersés entre appels et messages, sans comparaison claire des prix ni suivi du colis en route.",
-      "en": "Estimating furniture size and moving cost is hard, and talking to movers is scattered across calls and messages, with no clear price comparison and no tracking of the shipment on the road."
+    "full_description": {
+      "ar": "مرحال منصة تربط الزبائن بناقلي الأثاث والبضائع، وتضم تطبيقاً جوالاً ولوحة تحكم وموقعاً بالعربية والفرنسية.",
+      "fr": "Marhal relie les clients aux transporteurs de meubles et de marchandises : application mobile, tableau de bord et site en arabe et en français.",
+      "en": "Marhal connects customers with furniture and goods movers, with a mobile app, a dashboard and an Arabic and French website."
     },
-    solution: {
-      "ar": "تطبيق واحد بتصميم أزرق وبرتقالي واضح يجمع القياس الذكي وطلب النقل ومقارنة العروض والتتبّع المباشر والرسائل، بواجهة عربية RTL تجعل نقل الأثاث أسهل وأكثر أماناً.",
-      "fr": "Une seule application au design bleu et orange clair qui réunit mesure intelligente, demande de transport, comparaison des offres, suivi en direct et messagerie, dans une interface arabe RTL qui rend le déménagement plus simple et plus sûr.",
-      "en": "One app with a clear blue-and-orange design that combines smart measurement, moving requests, offer comparison, live tracking and messaging in an Arabic RTL interface that makes moving furniture easier and safer."
-    },
-    features: {
+    "features": {
       "ar": [
-        "القياس الذكي: صوّر الأثاث ليقدّر الذكاء الاصطناعي الأبعاد والحجم والوزن",
-        "طلب نقل جديد: مدينة الانطلاق والوصول ونوع الأثاث ومعلومات إضافية",
-        "خدمات إضافية: مساعدة العمال، التحميل والتفريغ، التغليف، التأمين",
-        "مقارنة عروض الناقلين بالسعر ووقت الوصول والتقييم",
-        "تتبّع الشحنة على الخريطة مع مراحل الطلب والمسافة المتبقية",
-        "مكالمة ودردشة مباشرة مع السائق وإشعار عند الوصول",
-        "تقييم السائق بعد التسليم",
-        "صفحة «طلباتي»: حالات الطلبات والتفاصيل والفواتير والإشعارات",
-        "رسائل الناقلين ودعم الفريق مع خيارات دعم سريعة",
-        "حساب زبون أو ناقل، وتسجيل الدخول بالبريد أو Google أو Apple مع سياسة خصوصية واضحة"
+        "طلب نقل مع تفاصيل الأثاث والصور",
+        "قياس ذكي بالذكاء الاصطناعي",
+        "متابعة الطلبات",
+        "لوحة تحكم للإدارة",
+        "موقع ويب متجاوب"
       ],
       "fr": [
-        "Mesure intelligente : photographiez le meuble, l'IA estime dimensions, volume et poids",
-        "Nouvelle demande : villes de départ et d'arrivée, type de meubles, infos complémentaires",
-        "Services en plus : aide de manutentionnaires, chargement et déchargement, emballage, assurance",
-        "Comparaison des offres des transporteurs par prix, heure d'arrivée et note",
-        "Suivi du colis sur la carte avec étapes de la commande et distance restante",
-        "Appel et chat direct avec le chauffeur, notification à l'arrivée",
-        "Notation du chauffeur après la livraison",
-        "Page « Mes commandes » : statuts, détails, factures et notifications",
-        "Messagerie avec les transporteurs et le support, avec options d'aide rapide",
-        "Compte client ou transporteur, connexion par e-mail, Google ou Apple et politique de confidentialité claire"
+        "Demande de transport avec détails et photos",
+        "Mesure intelligente par IA",
+        "Suivi des commandes",
+        "Tableau de bord d'administration",
+        "Site web responsive"
       ],
       "en": [
-        "Smart Measurement: photograph furniture and AI estimates size, volume and weight",
-        "New moving request: pickup and drop-off cities, furniture type, extra details",
-        "Extra services: worker assistance, loading and unloading, packing, insurance",
-        "Compare mover offers by price, arrival time and rating",
-        "Shipment tracking on the map with order stages and remaining distance",
-        "Direct call and chat with the driver, arrival notification",
-        "Driver rating after delivery",
-        "“My Orders” page: statuses, details, invoices and notifications",
-        "Messages with movers and support, with quick support options",
-        "Customer or mover account, sign-in with email, Google or Apple, and a clear privacy policy"
+        "Moving requests with furniture details and photos",
+        "AI smart measurement",
+        "Order tracking",
+        "Admin dashboard",
+        "Responsive website"
       ]
     },
-    cover_image_url: "assets/projects/marhal/cover.webp",
-    thumbnail_url: "assets/projects/marhal/cover.webp",
-    gallery: [
-      "assets/projects/marhal/cover.webp",
-      "assets/projects/marhal/measure.webp",
-      "assets/projects/marhal/offers.webp",
-      "assets/projects/marhal/orders.webp",
-      "assets/projects/marhal/messages.webp",
-      "assets/projects/marhal/signup.webp"
+    "cover_image_url": "assets/projects/marhal-platform/cover.webp",
+    "thumbnail_url": "assets/projects/marhal-platform/cover.webp",
+    "gallery": [
+      "assets/projects/marhal-platform/cover.webp",
+      "assets/projects/marhal-platform/order.webp",
+      "assets/projects/marhal-platform/ai.webp",
+      "assets/projects/marhal-platform/tracking.webp",
+      "assets/projects/marhal-platform/screens.webp",
+      "assets/projects/marhal-platform/dashboard.webp",
+      "assets/projects/marhal-platform/website.webp"
     ]
   },
   {
@@ -549,6 +541,90 @@ const LOCAL_PROJECTS = [
           "assets/projects/haqqona/settings.webp",
           "assets/projects/haqqona/identity.webp"
       ]
+  },
+  {
+    id: "marhal-moving-app",
+    featured: true,
+    year: "2026",
+    badge: { ar: "تطبيق جوال", fr: "Application mobile", en: "Mobile App" },
+    likes_count: 1580,
+    demo_url: "",
+    categories: ["mobile"],
+    technologies: ["Mobile App", "AI Measurement", "Logistics", "Live Tracking", "Maps", "RTL / Arabic"],
+
+    title: {
+      "ar": "مرحّل — تطبيق نقل الأثاث والبضائع داخل الجزائر",
+      "fr": "Marhal — Application de transport de meubles et de marchandises en Algérie",
+      "en": "Marhal — Furniture & Goods Moving App for Algeria"
+    },
+    short_description: {
+      "ar": "تطبيق جوال يربط الزبائن بناقلي الأثاث والبضائع، مع قياس ذكي بالذكاء الاصطناعي من صورة واحدة، ومقارنة عروض الناقلين، وتتبّع الشحنة على الخريطة.",
+      "fr": "Application mobile qui met en relation clients et transporteurs de meubles et de marchandises, avec mesure intelligente par IA à partir d'une seule photo, comparaison des offres et suivi du colis sur la carte.",
+      "en": "A mobile app that connects customers with furniture and goods movers, featuring AI smart measurement from a single photo, mover offer comparison and live shipment tracking on a map."
+    },
+    full_description: {
+      "ar": "«مرحّل» منصة جزائرية تربط الزبائن بناقلي الأثاث والبضائع، من إرسال الطلب حتى التسليم. يبدأ الزبون طلب النقل بتحديد مدينتي الانطلاق والوصول ونوع الأثاث والمعلومات الإضافية. وبميزة «القياس الذكي» يصوّر أثاثه فيقدّر الذكاء الاصطناعي أبعاده وحجمه بالمتر المكعب ووزنه تلقائياً. بعد إرسال الطلب تصله عروض عدة ناقلين بسعر ووقت وصول متوقع ومواصفات كل ناقل، فيقارن ويختار الأنسب. ثم يتتبّع الشاحنة على الخريطة ويتواصل مع السائق بالمكالمة أو الدردشة، ويقيّمه بعد التسليم. وتجمع صفحة «طلباتي» كل الطلبات بحالاتها وتفاصيلها والفواتير، وتضم صفحة الرسائل محادثات الناقلين ودعم الفريق، مع تسجيل دخول بحساب زبون أو ناقل أو عبر Google وApple.",
+      "fr": "« Marhal » est une plateforme algérienne qui relie les clients aux transporteurs de meubles et de marchandises, de la demande jusqu'à la livraison. Le client démarre sa demande en choisissant les villes de départ et d'arrivée, le type de meubles et des informations complémentaires. Grâce à la « Mesure intelligente », il photographie son mobilier et l'IA estime automatiquement ses dimensions, son volume en mètres cubes et son poids. Après l'envoi, il reçoit les offres de plusieurs transporteurs avec prix, heure d'arrivée estimée et détails de chacun, puis compare et choisit. Il suit ensuite le camion sur la carte, contacte le chauffeur par appel ou chat et le note après la livraison. La page « Mes commandes » regroupe toutes les demandes avec leur statut, leurs détails et leurs factures, et la messagerie réunit les échanges avec les transporteurs et le support. L'inscription se fait en tant que client ou transporteur, ou via Google et Apple.",
+      "en": "“Marhal” is an Algerian platform that connects customers with furniture and goods movers, from sending the request to delivery. The customer starts a moving request by choosing the pickup and drop-off cities, the type of furniture and extra details. With the “Smart Measurement” feature they photograph their furniture and AI estimates its dimensions, volume in cubic meters and weight automatically. After sending the request, offers arrive from several movers with price, estimated arrival time and each mover's details, so the customer can compare and choose. They then track the truck on the map, contact the driver by call or chat, and rate them after delivery. The “My Orders” page gathers every request with its status, details and invoices, and the messages page holds conversations with movers and the support team. Sign-up is available as a customer or a mover, or through Google and Apple."
+    },
+    problem: {
+      "ar": "تقدير حجم الأثاث وسعر النقل صعب، والتواصل مع الناقلين مشتّت بين مكالمات ورسائل، دون مقارنة واضحة للأسعار ولا تتبّع للشحنة أثناء الطريق.",
+      "fr": "Estimer le volume des meubles et le prix du transport est difficile, et les échanges avec les transporteurs sont dispersés entre appels et messages, sans comparaison claire des prix ni suivi du colis en route.",
+      "en": "Estimating furniture size and moving cost is hard, and talking to movers is scattered across calls and messages, with no clear price comparison and no tracking of the shipment on the road."
+    },
+    solution: {
+      "ar": "تطبيق واحد بتصميم أزرق وبرتقالي واضح يجمع القياس الذكي وطلب النقل ومقارنة العروض والتتبّع المباشر والرسائل، بواجهة عربية RTL تجعل نقل الأثاث أسهل وأكثر أماناً.",
+      "fr": "Une seule application au design bleu et orange clair qui réunit mesure intelligente, demande de transport, comparaison des offres, suivi en direct et messagerie, dans une interface arabe RTL qui rend le déménagement plus simple et plus sûr.",
+      "en": "One app with a clear blue-and-orange design that combines smart measurement, moving requests, offer comparison, live tracking and messaging in an Arabic RTL interface that makes moving furniture easier and safer."
+    },
+    features: {
+      "ar": [
+        "القياس الذكي: صوّر الأثاث ليقدّر الذكاء الاصطناعي الأبعاد والحجم والوزن",
+        "طلب نقل جديد: مدينة الانطلاق والوصول ونوع الأثاث ومعلومات إضافية",
+        "خدمات إضافية: مساعدة العمال، التحميل والتفريغ، التغليف، التأمين",
+        "مقارنة عروض الناقلين بالسعر ووقت الوصول والتقييم",
+        "تتبّع الشحنة على الخريطة مع مراحل الطلب والمسافة المتبقية",
+        "مكالمة ودردشة مباشرة مع السائق وإشعار عند الوصول",
+        "تقييم السائق بعد التسليم",
+        "صفحة «طلباتي»: حالات الطلبات والتفاصيل والفواتير والإشعارات",
+        "رسائل الناقلين ودعم الفريق مع خيارات دعم سريعة",
+        "حساب زبون أو ناقل، وتسجيل الدخول بالبريد أو Google أو Apple مع سياسة خصوصية واضحة"
+      ],
+      "fr": [
+        "Mesure intelligente : photographiez le meuble, l'IA estime dimensions, volume et poids",
+        "Nouvelle demande : villes de départ et d'arrivée, type de meubles, infos complémentaires",
+        "Services en plus : aide de manutentionnaires, chargement et déchargement, emballage, assurance",
+        "Comparaison des offres des transporteurs par prix, heure d'arrivée et note",
+        "Suivi du colis sur la carte avec étapes de la commande et distance restante",
+        "Appel et chat direct avec le chauffeur, notification à l'arrivée",
+        "Notation du chauffeur après la livraison",
+        "Page « Mes commandes » : statuts, détails, factures et notifications",
+        "Messagerie avec les transporteurs et le support, avec options d'aide rapide",
+        "Compte client ou transporteur, connexion par e-mail, Google ou Apple et politique de confidentialité claire"
+      ],
+      "en": [
+        "Smart Measurement: photograph furniture and AI estimates size, volume and weight",
+        "New moving request: pickup and drop-off cities, furniture type, extra details",
+        "Extra services: worker assistance, loading and unloading, packing, insurance",
+        "Compare mover offers by price, arrival time and rating",
+        "Shipment tracking on the map with order stages and remaining distance",
+        "Direct call and chat with the driver, arrival notification",
+        "Driver rating after delivery",
+        "“My Orders” page: statuses, details, invoices and notifications",
+        "Messages with movers and support, with quick support options",
+        "Customer or mover account, sign-in with email, Google or Apple, and a clear privacy policy"
+      ]
+    },
+    cover_image_url: "assets/projects/marhal/cover.webp",
+    thumbnail_url: "assets/projects/marhal/cover.webp",
+    gallery: [
+      "assets/projects/marhal/cover.webp",
+      "assets/projects/marhal/measure.webp",
+      "assets/projects/marhal/offers.webp",
+      "assets/projects/marhal/orders.webp",
+      "assets/projects/marhal/messages.webp",
+      "assets/projects/marhal/signup.webp"
+    ]
   },
   {
     id: "acmm-medical-space",

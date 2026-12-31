@@ -537,7 +537,7 @@ function projectQuickLinkList(p) {
     { key: "website_url", cls: "ql-web", icon: QL_ICONS.web, label: L("Website", "Site web", "الموقع") },
     { key: "github_url", cls: "ql-git", icon: QL_ICONS.github, label: "GitHub" },
     { key: "video_url", cls: "ql-video", icon: QL_ICONS.video, label: L("Video", "Vidéo", "فيديو") },
-  ].filter((l) => p && p[l.key]).map((l) => ({ ...l, url: p[l.key] }));
+  ].filter((l) => p && (p[l.key] || (p.stores_soon && l.badge))).map((l) => ({ ...l, url: p[l.key] || "#", soon: !p[l.key] }));
 }
 
 /* small round icons (project cards) */
@@ -545,7 +545,7 @@ function projectQuickLinksHtml(p) {
   const list = projectQuickLinkList(p);
   if (!list.length) return "";
   return `<div class="ql-wrap">${list.map((l) =>
-    `<a class="ql ${l.cls}" href="${escHtml(l.url)}" target="_blank" rel="noopener noreferrer" title="${escHtml(l.label)}" aria-label="${escHtml(l.label)}">${l.icon}</a>`
+    `<a class="ql ${l.cls}"${l.soon ? " data-soon" : ""} href="${escHtml(l.url)}" target="_blank" rel="noopener noreferrer" title="${escHtml(l.label)}" aria-label="${escHtml(l.label)}">${l.icon}</a>`
   ).join("")}</div>`;
 }
 
@@ -554,10 +554,18 @@ function projectTopbarHtml(p) {
   const list = projectQuickLinkList(p);
   if (!list.length) return "";
   return `<div class="pm-topbar">${list.map((l) => l.badge
-    ? `<a class="pm-badge-link" href="${escHtml(l.url)}" target="_blank" rel="noopener noreferrer" title="${escHtml(l.label)}" aria-label="${escHtml(l.label)}"><img src="${l.badge}" alt="${escHtml(l.label)}" height="40" loading="lazy" decoding="async"></a>`
+    ? `<a class="pm-badge-link"${l.soon ? " data-soon" : ""} href="${escHtml(l.url)}" target="_blank" rel="noopener noreferrer" title="${escHtml(l.label)}" aria-label="${escHtml(l.label)}"><img src="${l.badge}" alt="${escHtml(l.label)}" height="40" loading="lazy" decoding="async"></a>`
     : `<a class="pm-quick" href="${escHtml(l.url)}" target="_blank" rel="noopener noreferrer" title="${escHtml(l.label)}">${l.icon}<span>${escHtml(l.label)}</span></a>`
   ).join("")}</div>`;
 }
+
+/* store icons of apps that are not published yet */
+document.addEventListener("click", (e) => {
+  if (!e.target.closest || !e.target.closest("[data-soon]")) return;
+  e.preventDefault();
+  e.stopPropagation();
+  showShareToast({ ar: "سيتوفر قريباً", fr: "Bientôt disponible", en: "Coming soon" }[currentLang()] || "Coming soon");
+}, true);
 
 function shareButtonHtml(projectId, sizeClass = "") {
   const label = shareLabel();
