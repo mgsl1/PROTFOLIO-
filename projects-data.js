@@ -20,6 +20,59 @@ const LOCAL_CATEGORIES = [
 
 const LOCAL_PROJECTS = [
   {
+    "id": "oseparler",
+    "featured": true,
+    "year": "2026",
+    "badge": {
+      "ar": "تطبيقات ومنصة",
+      "fr": "Applications et plateforme",
+      "en": "Apps & Platform"
+    },
+    "likes_count": 1300,
+    "demo_url": "",
+    "categories": [
+      "mobile",
+      "dashboard",
+      "website"
+    ],
+    "technologies": [
+      "Mobile Apps",
+      "Dashboards",
+      "Web"
+    ],
+    "title": {
+      "ar": "OSEPARLER — تطبيقات ولوحات تحكم",
+      "fr": "OSEPARLER — Applications et tableaux de bord",
+      "en": "OSEPARLER — Apps and Dashboards"
+    },
+    "short_description": {
+      "ar": "تطبيقات جوال ولوحات تحكم بتصميم متكامل. المشروع محفوظ لصاحبه.",
+      "fr": "Applications mobiles et tableaux de bord au design cohérent. Projet protégé.",
+      "en": "Mobile apps and dashboards with a cohesive design. Protected project."
+    },
+    "full_description": {
+      "ar": "عرض بصري للواجهات. تفاصيل المشروع خاصة، وجميع الحقوق محفوظة لصاحبه.",
+      "fr": "Aperçu visuel des interfaces. Les détails du projet sont confidentiels. Tous droits réservés à son propriétaire.",
+      "en": "A visual preview of the interfaces. Project details are private. All rights reserved to its owner."
+    },
+    "cover_image_url": "assets/projects/oseparler/cover.webp",
+    "thumbnail_url": "assets/projects/oseparler/cover.webp",
+    "gallery": [
+      "assets/projects/oseparler/cover.webp",
+      "assets/projects/oseparler/web-1.webp",
+      "assets/projects/oseparler/web-2.webp",
+      "assets/projects/oseparler/web-3.webp",
+      "assets/projects/oseparler/web-4.webp",
+      "assets/projects/oseparler/web-5.webp",
+      "assets/projects/oseparler/app1.webp",
+      "assets/projects/oseparler/app2.webp",
+      "assets/projects/oseparler/app3.webp",
+      "assets/projects/oseparler/app4.webp",
+      "assets/projects/oseparler/par1.webp",
+      "assets/projects/oseparler/par2.webp"
+    ]
+  },
+  {
     "id": "marhal-platform",
     "featured": true,
     "year": "2026",
